@@ -1,0 +1,47 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: BLACK;
+}
+
+canvas {
+  display: block;
+  touch-action: none;
+}
+
+/* Time-of-day buttons */
+.modes {
+  position: fixed;
+  left: 50%;
+  bottom: max(20px, env(safe-area-inset-bottom));
+  translate: -50% 0;
+  display: flex;
+  gap: 4px;
+  padding: 5px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18);
+  backdrop-filter: blur(10px);
+}
+
+.modes button {
+  border: 0;
+  border-radius: 999px;
+  padding: 9px 18px;
+  font: 500 14px system-ui, sans-serif;
+  white-space: nowrap;
+  color: #33343a;
+  background: transparent;
+  cursor: pointer;
+}
+
+.modes button:hover {
+  background: rgba(0, 0, 0, 0.07);
+}
+
+.modes button[aria-pressed='true'] {
+  color: #fff;
+  background: #26272d;
+}
